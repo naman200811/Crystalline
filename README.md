@@ -96,8 +96,8 @@ npm run preview
 
 ## Usage
 
-1. Open Frostine.
-2. Click **ACTIVATE FROSTINE**.
+1. Open .
+2. Click **ACTIVATE Crystalline **.
 3. Allow browser webcam access.
 4. Hold one hand in front of the camera.
 5. Use the supported gestures to activate effects.
@@ -105,5 +105,5 @@ npm run preview
 For the best tracking results, use a bright environment and keep the full hand in frame.
 
 ## Privacy
-
-Frostine processes webcam frames locally in the browser through MediaPipe. The current application code does not upload camera frames or gesture results to an application backend. Video and landmark processing stop when the page is closed.
+Crystalline  p
+rocesses webcam frames locally in the browser through MediaPipe. The current application code does not upload camera frames or gesture results to an application backend. Video and landmark processing stop when the page is closed.
