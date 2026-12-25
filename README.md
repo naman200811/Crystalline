@@ -1,4 +1,4 @@
-# Frostine
+# Crystalline 
 
 Frostine is a browser-based Christmas gesture experience that transforms real-time hand movements into magical visual effects using a webcam, MediaPipe hand tracking, and Three.js.
 
